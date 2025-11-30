@@ -1,0 +1,10 @@
+name = "theorems"
+version = "0.1.0"
+defaultTargets = ["theorems"]
+
+[[lean_lib]]
+name = "Theorems"
+
+[[lean_exe]]
+name = "theorems"
+root = "Main"
